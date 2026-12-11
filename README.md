@@ -1,8 +1,6 @@
-# Software Engineer (AI/Blockchain)  ⚡️
+# Forward Deployed Engineer  ⚡️
 
-Software Engineer specializing in AI, multi-agent systems, and blockchain, with experience building intelligent software, distributed systems, and financial technology infrastructure. Skilled in designing AI-powered platforms, autonomous agents, scalable backend services, and smart contracts using Rust, Python, TypeScript, and Solidity.
-
-Currently building an AI-powered quantitative research platform that automates the entire research pipeline—from market analysis and alpha discovery to strategy generation, backtesting, validation, and research memory—using LLMs, LangGraph, and statistical analysis. Passionate about building production-grade systems at the intersection of AI, quantitative finance, and distributed infrastructure.
+Forward Deployed Engineer specializing in AI, multi-agent systems, and blockchain, with experience building intelligent software, distributed systems, and financial technology infrastructure. Skilled in designing AI-powered platforms, autonomous agents, scalable backend services, and smart contracts using Rust, Python, TypeScript, and Solidity.
 
 ## 🏆Achievements
 Top 20 HackNITR 4.0 🏆
